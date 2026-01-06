@@ -9,11 +9,11 @@ Add one or more documents to an index.
 **Endpoint:** `POST /indexes/:id/documents`
 
 **Query Parameters:**
-- `format` (optional) - Input format: `jsoneachrow` (default)
+- `format` (optional) - Input format: `jsoneachrow` (default), `msgpack`. See [Formats](Formats) for details.
 
 **Request Body:**
 
-Documents in JSON Lines format (one JSON object per line):
+Documents in the specified format. Default is JSON Lines format (one JSON object per line):
 
 ```
 {"id": "1", "title": "First Document", "content": "Hello World"}
