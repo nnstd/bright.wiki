@@ -164,42 +164,6 @@ Special characters that need escaping:
 + - = && || > < ! ( ) { } [ ] ^ " ~ * ? : \ /
 ```
 
-## Examples
-
-### E-commerce Search
-
-Find laptops under $1000:
-```
-category:electronics AND name:laptop AND price:<1000
-```
-
-Find products in stock:
-```
-inStock:true AND (category:electronics OR category:computers)
-```
-
-### Content Search
-
-Find recent blog posts about technology:
-```
-type:blog AND category:technology AND published:>2024-01-01
-```
-
-Find articles by author:
-```
-author:"Jane Smith" AND status:published
-```
-
-### Combined Queries
-
-```
-(title:"quick start" OR title:"getting started") AND tags:tutorial AND difficulty:beginner
-```
-
-```
-category:books AND (author:tolkien OR author:"c.s. lewis") AND price:<30
-```
-
 ## Tips
 
 1. **Default Operator:** If no operator is specified, OR is used
