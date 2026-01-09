@@ -66,9 +66,26 @@ Multiple sort fields:
 curl -X POST "http://localhost:3000/indexes/products/searches?sort[]=category&sort[]=-price"
 ```
 
+**Using POST body:**
+
+```bash
+curl -X POST "http://localhost:3000/indexes/products/searches" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "q": "laptop",
+    "sort": ["category", "-price", "-_score"]
+  }'
+```
+
 **Special Sort Fields:**
 - `_score` - Relevance score (default: descending)
 - `_id` - Document ID
+
+**Sort Order:**
+- Prefix field name with `-` for descending order
+- No prefix means ascending order
+- Results are sorted by the first field, then by subsequent fields for ties
+- **All fields in the sort order MUST be indexed**
 
 ## Attribute Filtering
 
