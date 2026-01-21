@@ -44,3 +44,4 @@ All responses are in JSON format.
 - [Index Management](Index-Management) - Create, update, and delete indexes
 - [Document Operations](Document-Operations) - Add, update, and delete documents
 - [Search](Search) - Search documents with various filters and options
+- [Data Ingestion](Data-Ingestion) - Sync data from external sources (PostgreSQL)
