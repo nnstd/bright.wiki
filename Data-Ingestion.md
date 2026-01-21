@@ -68,4 +68,4 @@ Control ingress behavior using the PATCH endpoint with `{"state": "..."}`:
 | `running` | Ingress is active and listening for changes |
 | `syncing` | Ingress is actively syncing data |
 | `paused` | Ingress is temporarily paused |
-| `error` | Ingress encountered an error |
+| `failed` | Ingress encountered an error |
