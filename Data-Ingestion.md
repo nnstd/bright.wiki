@@ -48,7 +48,7 @@ Control ingress behavior using the PATCH endpoint with `{"state": "..."}`:
   "type": "postgres",
   "status": "running",
   "config": { ... },
-  "stats": {
+  "statistics": {
     "last_sync_at": "2024-01-20T10:30:00Z",
     "documents_synced": 15420,
     "documents_deleted": 42,

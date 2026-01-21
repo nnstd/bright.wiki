@@ -233,7 +233,7 @@ This ensures no data is lost during service interruptions.
 curl "http://localhost:3000/indexes/products/ingresses/pg-products"
 ```
 
-Look at the `stats` field:
+Look at the `statistics` field:
 - `last_error`: Most recent error message
 - `error_count`: Total errors encountered
 - `full_sync_complete`: Whether initial sync finished
